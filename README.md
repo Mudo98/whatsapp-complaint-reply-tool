@@ -1,16 +1,19 @@
 # WhatsApp Customer Complaint Reply Generator
 
-A web tool built for small businesses (shops, courier services, Airbnbs, and restaurants) to instantly turn customer complaints into polite, professional WhatsApp response drafts.
+**Live URL:** https://whatsapp-complaint-reply-tool.onrender.com
 
-## Live Demo
-[View Live App](https://onrender.com)
-*(Note: Hosted on Render's free tier—initial page load may take ~50 seconds to wake up.)*
+## What This Tool Does
+This web application helps small businesses—such as local shops, restaurants, courier services, and Airbnbs—respond quickly and professionally to customer complaints received on WhatsApp. Instead of spending 20 minutes drafting a message under pressure, a business owner simply pastes the customer's complaint and clicks **Generate Reply** to get a polite, empathetic response on the same page.
 
-## What It Does
-- **Instant Drafting:** Staff paste a customer complaint and click **Generate Reply** to get a ready-to-send response in seconds.
-- **Brand-Safe Tone:** Automatically acknowledges the issue warmly, offers a clear next step, avoids blaming the customer or team, and prevents over-promising refunds or guarantees.
+The AI backend is configured to:
+* Acknowledge the customer's issue clearly and politely.
+* Offer a practical next step toward resolution.
+* Avoid placing blame on the customer, staff, or third parties.
+* Avoid over-promising refunds or guarantees outside business policy.
 
-## Commercial Pricing (Branded Client Version)
-For a customized, business-branded deployment (custom logo, business-specific policies, and tailored tone guidelines):
-- **One-Time Setup & Customization Fee:** $150 – $250 USD (or KES 20,000 – 30,000)
-- **Monthly Hosting, API Usage & Maintenance:** $25 – $40 USD/month (or KES 3,500 – 5,000/month)
+## Client Pricing (Branded Version)
+For a small business client looking for a custom-branded version of this tool, I would charge:
+* **One-Time Setup & Branding Fee:** **KES 20,000** (~$150 USD)
+  * Includes custom business logo, brand colors, custom domain setup, and tailoring the AI prompt to the client's specific refund, delivery, and customer service policies.
+* **Monthly Hosting & Maintenance:** **KES 3,000 / month** (~$25 USD)
+  * Covers cloud hosting, AI API usage costs, uptime monitoring, and ongoing prompt adjustments.
